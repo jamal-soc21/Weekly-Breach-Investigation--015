@@ -1,5 +1,5 @@
 # Weekly-Breach-Investigation--015
-<img width="1149" height="1369" alt="unnamed" src="https://github.com/user-attachments/assets/fbf826d8-5bc9-4a06-9b5b-7745e6ecd944" />
+<img width="1254" height="1254" alt="unnamed" src="https://github.com/user-attachments/assets/94f48b9d-af83-4c69-ae70-6d929b270888" />
 
 Breach: BlueNoroff — ClickFix‑Style Phishing Kit (Zoom & Teams Impersonation)
 Analyst: Jamal Mahmoad
